@@ -189,8 +189,55 @@ $ php artisan cache:clear
 $ php artisan clear-compiled
 ```
 
+以下2つのファイルを削除する。
+
+- `/bootstrap/cache/services.json`
+- `/bootstrap/cache/compiled.php`
+
+## 最適化
+
+### ルートキャッシュ
+
+```
+$ artisan route:cache
+```
+
+- ルーティング定義をbase64_encodeで以下ファイルに出力
+  - `/bootstrap/cache/routes.php`
+- 注意点: クロージャ定義のルーティングがあると、最適化されずエラーになる
+  - `/bootstrap/cache/routes.php` が作成されず通常のルーティングアクセス
+  - アクセスできなくなるわけではない
+
+### 設定ファイルキャッシュ
+
+```
+$ php artisan config:cache
+```
+
+- `/bootstrap/cache/config.php` config 以下の設定ファイルを「var_export」して以下ファイルに出力
+
 ### フレームワークの最適化
+
+フレームワークのコードを結合して一つのファイルに纏める
 
 ```
 $ php artisan optimize
 ```
+
+- `/bootstrap/cache/compiled.php`
+- `/config/compile.php` の files ブロックににキャッシュ対象のクラスを書けば一緒に結合される
+
+### autoload自動生成
+
+```
+$ composer dump-autoload
+```
+
+- autoloadを自動で生成してくれる
+  - `autoload_classmap.php`
+  - `autoload_files.php`
+  - `autoload_namespaces.php`
+  - `autoload_psr4.php`
+  - `autoload_real.php`
+- 新たなクラス定義やファイル定義を行うたびに実行する
+- composer installでパッケージインストールと同時に実行される
