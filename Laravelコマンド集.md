@@ -129,3 +129,11 @@ $ php artisan migrate:reset
 ```
 $ php artisan migrate:fresh
 ```
+
+## シーディング
+
+```
+$ php artisan db:seed
+```
+
+テストデータを投入する。
