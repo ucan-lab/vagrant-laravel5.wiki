@@ -156,3 +156,41 @@ $ php artisan db:seed
 ```
 
 テストデータを投入する。
+
+## キャッシュ系
+
+### ルートキャッシュクリア
+
+```
+$ php artisan route:clear
+```
+
+### ビューキャッシュクリア
+
+```
+$ php artisan view:clear
+```
+
+### 設定キャッシュクリア
+
+```
+$ php artisan config:clear
+```
+
+### アプリケーションキャッシュクリア
+
+```
+$ php artisan cache:clear
+```
+
+### コンパイル済みクラスファイルの削除
+
+```
+$ php artisan clear-compiled
+```
+
+### フレームワークの最適化
+
+```
+$ php artisan optimize
+```
