@@ -95,3 +95,35 @@ $ touch resources/views/posts/{index,show,create,edit}.blade.php
 ```
 
 ビューファイルを生成するmakeコマンドはないので自分で作成します。
+
+## migrate系
+
+### マイグレート
+
+```
+$ php artisan migrate
+```
+
+### ロールバック
+
+```
+$ php artisan migrate:rollback
+```
+
+### マイグレート状態確認
+
+```
+$ php artisan migrate:status
+```
+
+### マイグレート初期化
+
+```
+$ php artisan migrate:reset
+```
+
+### マイグレート初期化＆実施＆シーディング
+
+```
+$ php artisan migrate:fresh
+```
