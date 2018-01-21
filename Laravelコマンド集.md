@@ -66,12 +66,14 @@ makeコマンドは各ファイルのひな形を生成してくれる便利コ�
 ### マイグレーションファイルのひな形生成
 
 ```
-$ php artisan make:migration CreatePostsTable
+$ php artisan make:migration CreatePostsTable --create=posts
+$ php artisan make:migration AddUserIdToPostsTable --table=posts
 ```
 
+- `--create` テーブル作成のマイグレーション
+- `--table` テーブル変更のマイグレーション
+
 `database/migrations` へマイグレーションファイルのひな形を生成する。
-パスカルケース命名する。何をするマイグレーションかわかる名前を付ける。
-例では `postsテーブルを作成する` マイグレーションになります。
 
 ### モデルファイルのひな形生成
 
