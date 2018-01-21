@@ -1,5 +1,63 @@
-## Laravelのバージョン確認
+### Laravelのバージョン確認
 
 ```
 $ php artisan --version
+Laravel Framework 5.5.28
 ```
+
+### コマンドリスト
+
+https://github.com/ucan-lab/tips/issues/32
+
+```
+$ php artisan list
+```
+
+### アプリケーションキー生成
+
+```
+$ php artisan key:generate
+```
+
+`APP_KEY=` を生成する。 `create-project` でインストールした際は自動的に実行されている。
+
+### 認証機能の生成
+
+```
+$ php artisan make:auth
+```
+
+ログイン画面とユーザ登録画面のビューとルートのひな形を生成してくれる。
+ログイン機能を作りたい場合はこのコマンドを実行してから作り込んでいくと良い。
+
+### REPL (Read-Eval-Print Loop)
+
+```
+$ php artisan tinker
+```
+
+tinkerとはLaravelでプログラムを対話的に扱える、ちょっとした動作確認に使える便利なシステムです。
+
+## makeコマンド系
+
+makeコマンドは各ファイルのひな形を生成してくれる便利コマンドです。
+仕様用途が高いと思われるものを抜粋して紹介します。
+
+### マイグレーションファイルのひな形生成
+
+```
+$ php artisan make:migration CreatePostsTable
+```
+
+`database/migrations` へマイグレーションファイルのひな形を生成する。
+パスカルケース命名する。何をするマイグレーションかわかる名前を付ける。
+例では `postsテーブルを作成する` マイグレーションになります。
+
+### モデルファイルのひな形生成
+
+```
+$ php artisan make:model Post
+```
+
+`app` へモデルファイルのひな形を生成する。
+パスカルケース命名する。
