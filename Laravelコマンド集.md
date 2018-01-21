@@ -62,3 +62,36 @@ $ php artisan make:model Post
 
 `app` へモデルファイルのひな形を生成する。
 パスカルケース命名する。
+
+### シーダーファイルのひな形生成
+
+```
+$ php artisan make:seeder PostsTableSeeder
+```
+
+### ファクトリーファイルのひな形生成
+
+```
+$ php artisan make:factory PostFactory
+```
+
+### コントローラファイルのひな形生成
+
+```
+$ php artisan make:controller PostsController
+```
+
+### フォームリクエストファイルのひな形生成
+
+```
+$ php artisan make:request PostRequest
+```
+
+### ビューファイルの生成
+
+```
+$ mkdir resources/views/posts
+$ touch resources/views/posts/{index,show,create,edit}.blade.php
+```
+
+ビューファイルを生成するmakeコマンドはないので自分で作成します。
