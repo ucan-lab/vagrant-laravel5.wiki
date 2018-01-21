@@ -234,10 +234,11 @@ $ composer dump-autoload
 ```
 
 - autoloadを自動で生成してくれる
-  - `autoload_classmap.php`
-  - `autoload_files.php`
-  - `autoload_namespaces.php`
-  - `autoload_psr4.php`
-  - `autoload_real.php`
+  - `vendor/composer/autoload_classmap.php`
+  - `vendor/composer/autoload_files.php`
+  - `vendor/composer/autoload_namespaces.php`
+  - `vendor/composer/autoload_psr4.php`
+  - `vendor/composer/autoload_real.php`
+  - `vendor/composer/autoload_static.php`
 - 新たなクラス定義やファイル定義を行うたびに実行する
 - composer installでパッケージインストールと同時に実行される
