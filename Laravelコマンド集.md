@@ -96,7 +96,9 @@ $ touch resources/views/posts/{index,show,create,edit}.blade.php
 
 ビューファイルを生成するmakeコマンドはないので自分で作成します。
 
-## migrate系
+## migrateコマンド系
+
+マイグレートはテーブル構成の履歴管理機能です。
 
 ### マイグレート
 
