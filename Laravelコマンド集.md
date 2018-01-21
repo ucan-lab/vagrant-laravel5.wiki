@@ -5,6 +5,17 @@ $ php artisan --version
 Laravel Framework 5.5.28
 ```
 
+### ビルトインサーバ起動
+
+```
+$ php artisan serve
+$ php artisan serve --host 192.168.33.1 --port 8000
+```
+
+- `--host` アクセス許可するホストIPを指定。デフォルトは `127.0.0.1`
+  - `0.0.0.0` と指定するとアクセスを全て許可する。
+- `--port` サービスのポートを指定。デフォルトは `8000`
+
 ### コマンドリスト
 
 https://github.com/ucan-lab/tips/issues/32
@@ -12,6 +23,14 @@ https://github.com/ucan-lab/tips/issues/32
 ```
 $ php artisan list
 ```
+
+### ルーティング一覧
+
+```
+$ php artisan route:list
+```
+
+登録されているルーティングを一覧表示する。
 
 ### アプリケーションキー生成
 
