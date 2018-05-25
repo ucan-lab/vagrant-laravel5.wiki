@@ -59,11 +59,13 @@ $ php artisan tinker
 $ php artisan migrate
 ```
 
-## ビルトインサーバ起動
+## Laravelビルトインサーバ起動
 
 ```
 $ php artisan serve --host 0.0.0.0
 ```
+
+Vagrant環境からLaravelサーバを起動しているので外部アクセスを許可してあげる必要があります。
 
 - http://192.168.99.99:8000
 
