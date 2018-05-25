@@ -1,7 +1,7 @@
 Homebrew からインストールする方法と dmg からインストールする方法があります。  
 お好きな方法でどうぞ。
 
-# Homebrew から Vagrant&VirtualBoxをインストールする
+# Homebrew からインストールする
 
 ## Homebrew インストール
 
@@ -42,7 +42,7 @@ $ brew cask reinstall vagrant virtualbox
 $ vagrant plugin update
 ```
 
-# dmg から Vagrant&VirtualBoxをインストールする
+# dmg からインストールする
 
 - [https://www.vagrantup.com](https://www.vagrantup.com)
 - [https://www.virtualbox.org](https://www.virtualbox.org)
