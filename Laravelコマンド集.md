@@ -9,7 +9,7 @@ Laravel Framework 5.5.28
 
 ```
 $ php artisan serve
-$ php artisan serve --host 192.168.33.1 --port 8000
+$ php artisan serve --host 192.168.99.1 --port 8000
 ```
 
 - `--host` アクセス許可するホストIPを指定。デフォルトは `127.0.0.1`
