@@ -1,4 +1,4 @@
-Homebrew からインストールする方法と dmg からインストールする方法があります。
+Homebrew からインストールする方法と dmg からインストールする方法があります。  
 お好きな方法でどうぞ。
 
 # Homebrew から Vagrant&VirtualBoxをインストールする
