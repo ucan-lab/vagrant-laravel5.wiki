@@ -8,7 +8,7 @@ PROJECT_NAME=report-123456
 PROJECT_DB_NAME=`echo $PROJECT_NAME | sed s/-//`
 ```
 
-以下をコピペする。
+## 以下をコピペする。
 
 ```
 git clone git@github.com:$REPOSITORY_NAME $PROJECT_NAME
