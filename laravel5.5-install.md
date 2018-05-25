@@ -1,4 +1,4 @@
-# Laravelインストール例
+# Laravel5.5をインストールする例
 
 ## Vagrantfile
 
