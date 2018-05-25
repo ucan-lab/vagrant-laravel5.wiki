@@ -1,0 +1,26 @@
+# Laravelプロジェクトをgit cloneする例
+
+以下をコピペする。
+
+```
+REPOSITORY_NAME=user_name/repository_name.git
+PROJECT_NAME=report-123456
+PROJECT_DB_NAME=`echo $PROJECT_NAME | sed s/-//`
+```
+
+```
+git clone git@github.com:$REPOSITORY_NAME $PROJECT_NAME
+cd $PROJECT_NAME
+composer install
+cp .env.example .env
+
+mysql -e "create database $PROJECT_DB_NAME"
+sed -ie "s/DB_DATABASE=homestead/DB_DATABASE=$PROJECT_DB_NAME/" .env
+sed -ie "s/DB_USERNAME=homestead/DB_USERNAME=vagrant/" .env
+sed -ie "s/DB_PASSWORD=secret/DB_PASSWORD=MySQL5.7/" .env
+
+php artisan key:generate
+php artisan migrate
+php artisan serve --host=0.0.0.0
+```
+
