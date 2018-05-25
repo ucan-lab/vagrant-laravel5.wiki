@@ -1,12 +1,14 @@
 # Laravelプロジェクトをgit cloneする例
 
-以下をコピペする。
+## 変数設定する
 
 ```
 REPOSITORY_NAME=user_name/repository_name.git
 PROJECT_NAME=report-123456
 PROJECT_DB_NAME=`echo $PROJECT_NAME | sed s/-//`
 ```
+
+以下をコピペする。
 
 ```
 git clone git@github.com:$REPOSITORY_NAME $PROJECT_NAME
@@ -24,3 +26,4 @@ php artisan migrate
 php artisan serve --host=0.0.0.0
 ```
 
+http://192.168.99.99:8000
