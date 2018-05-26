@@ -135,5 +135,15 @@ $ heroku run php artisan migrate --force
 
 ## 動作確認
 
-https://app-name.herokuapp.com
-正常に表示されればデプロイ成功です。
+heroku open でデプロイしたアプリにアクセスして確認します。
+
+```
+$ heroku open
+ ▸    Error opening web browser.
+ ▸    Error: Exited with code 3
+ ▸
+ ▸    Manually visit https://app-name.herokuapp.com/ in your browser.
+```
+
+Vagrant上にブラウザがないため開けなくてエラーになります。  
+https://app-name.herokuapp.com へ直接アクセスして、正常に表示されればデプロイ成功です。
