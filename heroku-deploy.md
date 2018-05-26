@@ -88,19 +88,40 @@ Herokuの標準データベースはPostgreSQLです。
 
 ```
 $ heroku addons:create heroku-postgresql:hobby-dev
+Creating heroku-postgresql:hobby-dev on ⬢ app-name... free
+Database has been created and is available
+ ! This database is empty. If upgrading, you can transfer
+ ! data from another database with pg:copy
+Created postgresql-contoured-123456 as DATABASE_URL
 ```
 
 データベースを作成したら、環境変数 DATABASE_URL が設定されます。
 
 ```
 $ heroku config
+DATABASE_URL: postgres://pqvaex93avt1:66e164d7844aba83b806c586x6191ae80a1el485d8e19b3da449a721e253a7d1@ec2-54-97-192-144.compute-1.amazonaws.com:5432/d79f8aic890ksh
+```
+
+例として `DATABASE_URL` の具体例を表示しています。
+DATABASE_URL の構成は下記になります。
+
+```
+DATABASE_URL: postgres://ユーザ名:パスワード@ホスト名:5432/データベース名
 ```
 
 また、作成したデータベースは [Heroku Data](https://data.heroku.com) ページから確認できます。
 
 ## Laravel データベース設定
 
+```
 $ heroku config:set DB_CONNECTION=pgsql
+$ heroku config:set DB_USERNAME=pqvaex93avt1
+$ heroku config:set DB_PASSWORD=66e164d7844aba83b806c586x6191ae80a1el485d8e19b3da449a721e253a7d1
+$ heroku config:set DB_HOST=ec2-54-97-192-144.compute-1.amazonaws.com
+$ heroku config:set DB_DATABASE=d79f8aic890ksh
+```
+
+DATABASE_URLの値に合わせて書き換えて環境変数を設定してください。
 
 ## Laravel マイグレーション
 
