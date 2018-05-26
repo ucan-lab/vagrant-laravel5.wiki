@@ -71,11 +71,12 @@ $ git push heroku master
 
 ```
 $ heroku config:set APP_KEY=$(php artisan --no-ansi key:generate --show)
+Setting APP_KEY and restarting ⬢ ucan-microposts... done, v4
+APP_KEY: base64:ntdrEd7V2f9fsNfiJR0m1/uqDgs7OZscf7KE/goO6NI=
 ```
 
 ```
 $ heroku config
-
 ```
 
 APP_KEY が設定されたことを確認する。
