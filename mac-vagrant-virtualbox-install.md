@@ -46,3 +46,9 @@ $ vagrant plugin update
 
 - [https://www.vagrantup.com](https://www.vagrantup.com)
 - [https://www.virtualbox.org](https://www.virtualbox.org)
+
+```
+$ vagrant plugin install vagrant-vbguest vagrant-cachier
+```
+
+プラグインだけインストール実行ください。
