@@ -54,7 +54,7 @@ EOS
 ## Procfileをコミット
 
 ```
-$ git add .
+$ git add Procfile
 $ git commit -m 'Procfile'
 ```
 
