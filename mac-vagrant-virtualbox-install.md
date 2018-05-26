@@ -44,8 +44,8 @@ $ vagrant plugin update
 
 # dmg からインストールする
 
-- [https://www.vagrantup.com](https://www.vagrantup.com)
-- [https://www.virtualbox.org](https://www.virtualbox.org)
+- [https://www.vagrantup.com/downloads.html](https://www.vagrantup.com/downloads.html)
+- [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
 ```
 $ vagrant plugin install vagrant-vbguest vagrant-cachier
