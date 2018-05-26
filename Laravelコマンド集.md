@@ -99,7 +99,10 @@ $ php artisan make:factory PostFactory
 
 ```
 $ php artisan make:controller PostsController
+$ php artisan make:controller PostsController -r
 ```
+
+- `-r` オプションを付けるとresourceに対応するメソッドの雛形を作ってくれる
 
 ### フォームリクエストファイルのひな形生成
 
@@ -111,7 +114,7 @@ $ php artisan make:request PostRequest
 
 ```
 $ mkdir resources/views/posts
-$ touch resources/views/posts/{index,show,create,edit}.blade.php
+$ touch resources/views/posts/{index,show,create,edit,_form}.blade.php
 ```
 
 ビューファイルを生成するmakeコマンドはないので自分で作成します。
