@@ -67,19 +67,23 @@ $ git push heroku master
 この時点ではソースコードがherokuにpushされただけなので、アプリのURL(https://app-name.herokuapp.com
 )へアクセスしてもエラーとなります。
 
-## APP_KEY
+## Laravel 環境変数設定
 
 ```
 $ heroku config:set APP_KEY=$(php artisan --no-ansi key:generate --show)
-Setting APP_KEY and restarting ⬢ ucan-microposts... done, v4
-APP_KEY: base64:ntdrEd7V2f9fsNfiJR0m1/uqDgs7OZscf7KE/goO6NI=
+$ heroku config:set APP_LOG=errorlog
+$ heroku config:set APP_DEBUG=true
 ```
+
+- APP_KEY の設定がないとLaravelが動作しません
+- APP_LOG `heroku logs` でエラーログを参照できるようになります
+- APP_DEBUG ブラウザにエラー内容を表示します
 
 ```
 $ heroku config
 ```
 
-APP_KEY が設定されたことを確認する。
+APP_KEY, APP_LOG, APP_DEBUG が設定されたことを確認する。
 
 ## データベースの設定
 
