@@ -1,8 +1,18 @@
 # Laravel5.5をインストールする例
 
-## Vagrantfile
+## 予めmac側にプロジェクト用のディレクトリを作成しておくこと
 
 ```
+$ mkdir ../project_name
+```
+
+作業ディレクトリは Vagrantfile が置いてあるところとします。
+
+## Vagrantfile へ共有フォルダ設定を追記
+
+```
+$ vim Vagrantfile
+
   config.vm.synced_folder '../project_name', '/home/vagrant/project_name'
 ```
 
