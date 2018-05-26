@@ -63,6 +63,21 @@ makeコマンドは各ファイルのひな形を生成してくれる便利コ�
 仕様用途が高いと思われるものを抜粋して紹介します。<br>
 コマンドを叩かず、直接ファイルを作っても全然okです。
 
+### モデルファイルのひな形生成
+
+```
+$ php artisan make:model Post
+$ php artisan make:model Post -a
+```
+
+`app` へモデルのひな形を生成する。
+
+- `-m` マイグレーションのひな形を生成
+- `-f` ファクトリーのひな形を生成
+- `-c` 空のコントローラのひな形を生成
+- `-r` リソースコントローラのひな形を生成
+- `-a` マイグレーション、ファクトリー、リソースコントローラを生成
+
 ### マイグレーションファイルのひな形生成
 
 ```
@@ -75,36 +90,39 @@ $ php artisan make:migration add_user_id_to_posts_table --table=posts
 
 `database/migrations` へマイグレーションファイルのひな形を生成する。
 
-### モデルファイルのひな形生成
-
-```
-$ php artisan make:model Post
-```
-
-`app` へモデルファイルのひな形を生成する。
-
 ### シーダーファイルのひな形生成
 
 ```
 $ php artisan make:seeder PostsTableSeeder
 ```
 
-### ファクトリーファイルのひな形生成
+`database/seeds` へシーダーのひな形を生成する。
+
+### ファクトリーのひな形生成
 
 ```
 $ php artisan make:factory PostFactory
+$ php artisan make:factory PostFactory -m Post
 ```
+
+`database/factories` へファクトリーのひな形を生成する。
+
+- `-m` モデルを指定する
 
 ### コントローラファイルのひな形生成
 
 ```
 $ php artisan make:controller PostsController
 $ php artisan make:controller PostsController -r
+$ php artisan make:controller PostsController -m Post
 ```
 
-- `-r` オプションを付けるとresourceに対応するメソッドの雛形を作ってくれる
+`app/Http/Controllers` へコントローラを生成する。
 
-### フォームリクエストファイルのひな形生成
+- `-r` リソースに対応するメソッドのひな形を生成
+- `-m` リソース＋モデルルートバインディングしたひな形を生成
+
+### フォームリクエストのひな形生成
 
 ```
 $ php artisan make:request PostRequest
@@ -118,6 +136,34 @@ $ touch resources/views/posts/{index,show,create,edit,_form}.blade.php
 ```
 
 ビューファイルを生成するmakeコマンドはないので自分で作成します。
+
+make系のコマンドはまだまだ他にもたくさんあります。  
+今回は使用頻度が高そうなものを取り上げてます。
+
+```
+$ php artisan list | grep make
+ make
+  make:auth            Scaffold basic login and registration views and routes
+  make:command         Create a new Artisan command
+  make:controller      Create a new controller class
+  make:event           Create a new event class
+  make:exception       Create a new custom exception class
+  make:factory         Create a new model factory
+  make:job             Create a new job class
+  make:listener        Create a new event listener class
+  make:mail            Create a new email class
+  make:middleware      Create a new middleware class
+  make:migration       Create a new migration file
+  make:model           Create a new Eloquent model class
+  make:notification    Create a new notification class
+  make:policy          Create a new policy class
+  make:provider        Create a new service provider class
+  make:request         Create a new form request class
+  make:resource        Create a new resource
+  make:rule            Create a new validation rule
+  make:seeder          Create a new seeder class
+  make:test            Create a new test class
+```
 
 ## migrateコマンド系
 
