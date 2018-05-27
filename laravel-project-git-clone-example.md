@@ -4,7 +4,7 @@
 
 ```
 REPOSITORY_NAME=user_name/repository_name.git
-PROJECT_NAME=report-123456
+PROJECT_NAME=project-123456
 PROJECT_DB_NAME=`echo $PROJECT_NAME | sed s/-//`
 ```
 
