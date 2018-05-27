@@ -2,18 +2,13 @@
 
 ## 準備
 
-Vagrantのgitからssh接続設定を行っておく。
+Vagrantのgitからssh接続設定を行っておく。  
+予め記事を参考に `~/.ssh/github` の秘密鍵(と公開鍵)の設定を済ませておく。
+[Mac GitHub SSH接続設定](https://qiita.com/ucan-lab/items/e02f2d3a35f266631f24)
 
 ```
-$ vagrant ssh
-$ ssh-keygen -t ed25519 -N "" -f ~/.ssh/github -C sample@example.com
-$ cat ~/.ssh/github.pub
-```
-
-[https://github.com/settings/keys](https://github.com/settings/keys) 公開鍵をGitHubに登録する。  
-`~/.ssh/config` は環境構築時に設定済みです。
-
-```
+$ vagrant ssh-config > /tmp/ssh.config
+$ scp -F /tmp/ssh.config ~/.ssh/github vagrant@default:~/.ssh
 $ ssh -T github.com
 Hi xxx! You've successfully authenticated, but GitHub does not provide shell access.
 ```
