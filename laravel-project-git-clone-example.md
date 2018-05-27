@@ -3,7 +3,7 @@
 ## 準備
 
 Vagrantのgitからssh接続設定を行っておく。  
-予め記事を参考に `~/.ssh/github` の秘密鍵(と公開鍵)の設定を済ませておく。
+予め下記の記事を参考に `~/.ssh/github` の秘密鍵(と公開鍵)の設定を済ませておく。  
 [Mac GitHub SSH接続設定](https://qiita.com/ucan-lab/items/e02f2d3a35f266631f24)
 
 ```
