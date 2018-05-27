@@ -4,6 +4,22 @@
 
 Vagrantのgitからssh接続設定を行っておく。
 
+```
+$ vagrant ssh
+$ ssh-keygen -t ed25519 -N "" -f ~/.ssh/github -C sample@example.com
+$ cat ~/.ssh/github.pub
+```
+
+[https://github.com/settings/keys](https://github.com/settings/keys) 公開鍵をGitHubに登録する。
+`~/.ssh/config` は環境構築時に設定済みです。
+
+```
+$ ssh -T github.com
+Hi xxx! You've successfully authenticated, but GitHub does not provide shell access.
+```
+
+GitHubへsshして`successfully`が返ってくればok
+
 ## 変数設定する
 
 ```
