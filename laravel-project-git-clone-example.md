@@ -1,5 +1,9 @@
 # Laravelプロジェクトをgit cloneする例
 
+## 準備
+
+Vagrantのgitからssh接続設定を行っておく。
+
 ## 変数設定する
 
 ```
