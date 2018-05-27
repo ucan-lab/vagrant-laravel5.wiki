@@ -9,6 +9,7 @@ Vagrantのgitからssh接続設定を行っておく。
 ```
 $ vagrant ssh-config > /tmp/ssh.config
 $ scp -F /tmp/ssh.config ~/.ssh/github vagrant@default:~/.ssh
+$ vagrant ssh
 $ ssh -T github.com
 Hi xxx! You've successfully authenticated, but GitHub does not provide shell access.
 ```
