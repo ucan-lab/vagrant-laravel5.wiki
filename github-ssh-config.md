@@ -1,4 +1,4 @@
-# GitHub SSH接続設定
+# Mac GitHub SSH接続設定
 
 # 手順
 
