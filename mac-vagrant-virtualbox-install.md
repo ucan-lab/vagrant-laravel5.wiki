@@ -31,6 +31,13 @@ caskroom/homebrew-cask (git revision 3a8ce; last commit 2018-05-23)
 
 ```
 $ brew cask install vagrant virtualbox
+
+$ vagrant -v
+Vagrant 2.1.1
+
+$ VBoxManage -v
+5.2.12r122591
+
 $ vagrant plugin install vagrant-vbguest vagrant-cachier
 ```
 
