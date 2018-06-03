@@ -18,7 +18,7 @@ Homebrew/homebrew-core (git revision ecf41a; last commit 2018-05-23)
 ## Homebrew cask(バイナリアプリ管理)
 
 ```
-$ brew install caskroom/cask/brew-cask
+$ brew tap caskroom/cask
 ```
 
 ```
