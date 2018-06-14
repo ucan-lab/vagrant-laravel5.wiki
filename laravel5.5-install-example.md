@@ -77,6 +77,6 @@ $ php artisan serve --host 0.0.0.0
 
 Vagrant環境からLaravelサーバを起動しているので外部アクセスを許可してあげる必要があります。
 
-- http://192.168.99.99:8000
+- http://192.168.33.99:8000
 
 ![Laravel](https://i.gyazo.com/048e0a29861b003a33bea354f755b03e.png)
