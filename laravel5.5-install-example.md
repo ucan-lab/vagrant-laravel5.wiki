@@ -44,7 +44,7 @@ $ composer create-project --prefer-dist laravel/laravel . "5.5.*"
 ```
 $ sed -i -e 's/DB_DATABASE=homestead/DB_DATABASE=project_name/' .env
 $ sed -i -e 's/DB_USERNAME=homestead/DB_USERNAME=vagrant/' .env
-$ sed -i -e 's/DB_PASSWORD=secret/DB_PASSWORD=MySQL5.7/' .env
+$ sed -i -e 's/DB_PASSWORD=secret/DB_PASSWORD=P@ssw0rd/' .env
 ```
 
 ## MySQLデータベース作成
